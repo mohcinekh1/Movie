@@ -1,0 +1,7 @@
+# Exemple : copiez les lignes des clés dans votre vrai fichier local.properties
+# (créé par Android Studio à la racine du projet). Ne commitez JAMAIS local.properties.
+#
+# sdk.dir est rempli automatiquement par Android Studio. Ajoutez manuellement :
+
+TMDB_API_KEY=votre_cle_themoviedb
+GOOGLE_MAPS_API_KEY=votre_cle_google_maps

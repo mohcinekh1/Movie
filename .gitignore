@@ -1,0 +1,15 @@
+*.iml
+.gradle/
+local.properties
+**/.cxx/
+**/build/
+.DS_Store
+/captures
+.externalNativeBuild
+
+# Secrets / stores (never commit real keys or keystores)
+*.jks
+*.keystore
+
+# Android Studio / IntelliJ — chemins propres à la machine
+.idea/
